@@ -4,4 +4,4 @@ create table EvidenceTable(id int auto_increment primary key not null,myidentity
 
 create trigger identifierTrigger after insert
 on EvidenceTable for each row
-update EvidenceTable set  myidentity=CONCAT(id,'_',myidentity);
+update EvidenceTable set  myidentity=CONCAT(myidentity,'_',id);
